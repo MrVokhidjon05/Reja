@@ -15,8 +15,21 @@ app.set("views", "views");
 app.set("view engine", "ejs"); //BSSR 
 
 // 4. Routes code
+app.post("/create-item",  (req, res) => {
+  console.log(req.body);
+  res.json({ test: "success" });
+});
+
+app.get("/main", function (req, res) {
+  res.end(`<h1>Hello World By ALEX!</h1>`);
+});
+
+app.get("/gift", function (req, res) {
+  res.end(`<h1>Gift Page</h1>`);
+});
+
 app.get("/", function (req, res)  {
-  res.end("<h1>Hello World By ALEX!</h1>");
+  res.render('project');
 });
 
 const server = http.createServer(app);

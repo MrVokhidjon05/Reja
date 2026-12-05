@@ -1,1 +1,307 @@
-<div> hello world </div>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/main.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <div class="frame">
+        <div class="main_frame">
+            <div class="left_frame">
+                <div class="left_1">
+                    <div class="left_1-1">
+                        <img src="images/Profile.png" alt="profile" width="156px" height="142.53px">
+                    </div>
+                    <div class="left_1-2">
+                        <%=user.name%>
+                    </div>
+                    <div class="left_1-3">
+                        <%=user.profession%>
+                    </div>
+                    <div class="left-icons">
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Facebook.svg" class="icon-1">
+                            </div>
+                        </a>
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Instagram.svg" class="icon-1">
+                            </div>
+                        </a>
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Twitter.svg" class="icon-1">
+                            </div>
+                        </a>
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Linkeding.svg" class="icon-1">
+                            </div>
+                        </a>
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Youtube.svg" class="icon-1">
+                            </div>
+                        </a>
+                        <a class="link_href" href="">
+                            <div class="icon">
+                                <img src="/author/icons/Dribbble.svg" class="icon-1 icon-dribbble">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="marginer"></div>
+
+                <div class="left_2">
+                    <div class="info">
+                        <div class="info_1">Age:</div>
+                        <div class="info_2">
+                            <%= user.age %>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <div class="info_1">Residence:</div>
+                        <div class="info_2">
+                            <%= user.residence %>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <div class="info_1">Freelance:</div>
+                        <div class="info_2 info_green">Available</div>
+                    </div>
+                    <div class="info">
+                        <div class="info_1">Address:</div>
+                        <div class="info_2">
+                            <%= user.adress %>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="marginer"></div>
+
+                <div class="left_3">
+                    <div class="language-1">Languages</div>
+
+                    <div class="language-2">
+                        <div class="language-3">Russian</div>
+                        <div class="language-4">100</div>
+                    </div>
+                    <div class="language-5">
+                        <div class="language-6" style="width: 100%;"></div>
+                    </div>
+
+                    <div class="language-2">
+                        <div class="language-3">English</div>
+                        <div class="language-4">80</div>
+                    </div>
+                    <div class="language-5">
+                        <div class="language-6" style="width: 80%;"></div>
+                    </div>
+
+                    <div class="language-2">
+                        <div class="language-3">Korean</div>
+                        <div class="language-4">60</div>
+                    </div>
+                    <div class="language-5">
+                        <div class="language-6" style="width: 60%;"></div>
+                    </div>
+                </div>
+
+                <div class="marginer"></div>
+
+                <div class="left_4">
+                    <div class="skill-1">Skills</div>
+
+                    <div class="skill-2">
+                        <div class="skill-3">Html</div>
+                        <div class="skill-4">90</div>
+                    </div>
+                    <div class="skill-5">
+                        <div class="skill-6" style="width: 90%;"></div>
+                    </div>
+
+                    <div class="skill-2">
+                        <div class="skill-3">CSS</div>
+                        <div class="skill-4">85</div>
+                    </div>
+                    <div class="skill-5">
+                        <div class="skill-6" style="width: 85%;"></div>
+                    </div>
+
+                    <div class="skill-2">
+                        <div class="skill-3">Js</div>
+                        <div class="skill-4">80</div>
+                    </div>
+                    <div class="skill-5">
+                        <div class="skill-6" style="width: 80%;"></div>
+                    </div>
+
+                    <div class="skill-2">
+                        <div class="skill-3">Node.js</div>
+                        <div class="skill-4">75</div>
+                    </div>
+                    <div class="skill-5">
+                        <div class="skill-6" style="width: 75%;"></div>
+                    </div>
+
+                    <div class="skill-2">
+                        <div class="skill-3">Python</div>
+                        <div class="skill-4">85</div>
+                    </div>
+                    <div class="skill-5">
+                        <div class="skill-6" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <div class="marginer"></div>
+
+                <div class="left_5">
+                    <div class="extra-1">Extra Skills</div>
+
+                    <div class="extra-2">
+                        <img src="/author/icons/Icons.svg" class="extra-3" alt="icon">
+                        <div class="extra-4">Bootstrap, Materialize</div>
+                    </div>
+
+                    <div class="extra-2">
+                        <img src="/author/icons/Icons.svg" class="extra-3" alt="icon">
+                        <div class="extra-4">Stylus, Sass, Less</div>
+                    </div>
+
+                    <div class="extra-2">
+                        <img src="/author/icons/Icons.svg" class="extra-3" alt="icon">
+                        <div class="extra-4">Gulp, Webpack, Grunt</div>
+                    </div>
+
+                    <div class="extra-2">
+                        <img src="/author/icons/Icons.svg" class="extra-3" alt="icon">
+                        <div class="extra-4">GIT Knowledge</div>
+                    </div>
+                </div>
+
+                <div class="marginer"></div>
+
+                <div class="left_6">
+                    <a class="download-1" href="#">
+                        <div class="download-2">DOWNLOAD CV</div>
+                        <img src="/author/icons/Frame.svg" class="download-3" alt="download">
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="midd_frame">
+                <div class="hero-1">
+                    <div class="hero-2">
+                        <div class="hero-3">Doctor neurologists in OHSU Hospital</div>
+                        <div class="hero-4">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Et, volutpat feugiat placerat
+                            lobortis. Natoque rutrum semper sed suspendisse nunc lectus.
+                        </div>
+                        <a class="hero-5" href="#">HIRE ME →</a>
+                    </div>
+
+                    <img src="/author/images/midd_img.png" class="hero-6" alt="doctor">
+
+                    <div class="shape-1"></div>
+                    <div class="shape-2"></div>
+                    <div class="shape-3"></div>
+                    <div class="shape-4"></div>
+                    <div class="shape-5"></div>
+                    <div class="shape-6"></div>
+                    <div class="shape-7"></div>
+                </div>
+
+                <div class="service-1">
+                    <div class="service-2">My Services</div>
+                    <div class="service-3">
+                        Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                        consequat duis enim velit mollit. Lorem ipsum
+                    </div>
+
+                    <div class="service-4">
+                        <div class="service-5">
+                            <img src="/author/menu_icon/coding.svg" class="service-6" alt="web">
+                            <div class="service-7">Web Development</div>
+                            <div class="service-8">Blog, E-Commerce</div>
+                        </div>
+
+                        <div class="service-5">
+                            <img src="/author/menu_icon/illustration.svg" class="service-6" alt="ui ux">
+                            <div class="service-7">UI/UX Design</div>
+                            <div class="service-8">Mobile App, Website Design</div>
+                        </div>
+
+                        <div class="service-5">
+                            <img src="/author/menu_icon/Microphone.svg" class="service-6" alt="sound">
+                            <div class="service-7">Sound Design</div>
+                            <div class="service-8">Voice Over, Beat Making</div>
+                        </div>
+
+                        <div class="service-5">
+                            <img src="/author/menu_icon/game-development.svg" class="service-6" alt="game">
+                            <div class="service-7">Game Design</div>
+                            <div class="service-8">Character Design, Props &amp; Objects</div>
+                        </div>
+
+                        <div class="service-5">
+                            <img src="/author/menu_icon/Photographer.svg" class="service-6" alt="photo">
+                            <div class="service-7">Photography</div>
+                            <div class="service-8">Portrait, Product Photography</div>
+                        </div>
+
+                        <div class="service-5">
+                            <div class="service-7">Advertising</div>
+                            <div class="service-8 service-8-wide">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vitae nulla diam in ac dictum a
+                                urna viverra morbi.
+                            </div>
+                            <a class="service-9" href="#">ORDER NOW</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right_frame">
+                <a class="nav-1" href="#">
+                    <img src="/author/right_icon/Contrast.svg" class="nav-4" alt="contrast">
+                </a>
+
+                <div class="nav-3">
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Home.svg" class="nav-2" alt="home">
+                    </a>
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Service.svg" class="nav-2" alt="service">
+                    </a>
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Cv.svg" class="nav-2" alt="cv">
+                    </a>
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Portfolio.svg" class="nav-2" alt="portfolio">
+                    </a>
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Blog.svg" class="nav-2" alt="blog">
+                    </a>
+                    <a class="nav-1" href="#">
+                        <img src="/author/right_icon/Contact.svg" class="nav-2" alt="contact">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+</body>
+
+</html>

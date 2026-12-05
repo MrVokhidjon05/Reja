@@ -27,21 +27,13 @@ app.set("view engine", "ejs"); //BSSR
 
 // 4. Routes code
 app.post("/create-item",  (req, res) => {
-  console.log(req.body);
-  res.json({ test: "success" });
+  // console.log(req.body);
+  // res.json({ test: "success" });
 });
 
-app.get('/author', function (req, res) {
+app.get('/author',  (req, res) => {
   res.render('author', { user: user });
-});
-
-app.get("/main", function (req, res) {
-  res.end(`<h1>Hello World By ALEX!</h1>`);
-});
-
-app.get("/gift", function (req, res) {
-  res.end(`<h1>Gift Page</h1>`);
-});
+}); 
 
 app.get("/", function (req, res)  {
   res.render('project');

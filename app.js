@@ -56,13 +56,6 @@ app.post("/create-item", (req, res) => {
   });
 });
 
-// Bitta rejani o'chirish
-app.post("/delete-item", async (req, res) => {
-  const id = req.body.id;
-  await db.collection("plans").deleteOne({ _id: new mongodb.ObjectId(id) });
-  res.json({ state: "success" });
-});
-
 
 
 app.get("/author", (req, res) => {

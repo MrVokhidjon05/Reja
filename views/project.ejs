@@ -50,6 +50,20 @@
       </button>
     </div>
 
- 
+
+    <script>
+      document.addEventListener("click", function (qwerty) {
+        if (qwerty.target.classList.contains("delete-me")) {
+          fetch("/delete-item", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id: qwerty.target.dataset.id })
+          });
+          qwerty.target.parentElement.remove();
+        }
+
+        
+      });
+    </script>
   </body>
 </html>

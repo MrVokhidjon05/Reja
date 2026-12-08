@@ -1,54 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>REJA</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css"
-        integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous" />
-</head>
-
-<body style="background-color: #701C2C">
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css"
+      integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body style="background-color: #b8bbd1">
     <div class="container">
-        <h1 class="text-center my-5 text-white">REJA ISHGA TUSHDI XAVOTIRGA URIN YOQ</h1>
+      <h1 class="display-4 text-center py-1">REJA VA MAQSADLAR</h1>
 
-        <div class="jumbotron p-3 shadow-sm">
-            <form id="create-form" action="/create-item" method="POST">
-                <div class="d-flex align-items-center">
-                    <input id="create-field" name="item" autofocus autocomplete="off" class="form-control mr-3"
-                        type="text" style="flex: 1" />
-                    <button class="btn btn-primary" style="border-radius: 20px">
-                        Yangi Reja Qo'shish
-                    </button>
-                </div>
-            </form>
-        </div>
+      <div class="jumbotron p-3 shadow-sm">
+        <form id="create-form" action="/create-item" method="POST">
+          <div class="d-flex align-items-center">
+            <input
+              id="create-field"
+              name="item"
+              autofocus
+              autocomplete="off"
+              class="form-control mr-3"
+              type="text"
+              style="flex: 1"
+            />
+            <button class="btn btn-primary" style="border-radius: 20px">
+              Yangi Reja Qo'shish
+            </button>
+          </div>
+        </form>
+      </div>
 
-        <ul id="item-list" class="list-group pb-5">
-            <% items.forEach(function(item) { %>
-                <li class="list-group-item list-group-item-info d-flex align-items-center justify-content-between">
-                    <span class="item-text"><%= item.reja %></span>
-                    <button data-id="<%= item.id %>" class="delete-me btn btn-danger btn-sm" style="border-radius: 20px">
-                        O'chirish
-                    </button>
-                </li>
-            <% }) %>
-        </ul>
+      <ul id="item-list" class="list-group pb-3">
+        <% items.forEach(function(item) { %>
+          <li class="list-group-item list-group-item-info d-flex align-items-center justify-content-between">
+            <span><%= item.reja %></span>
+            <button data-id="<%= item._id %>" class="delete-me btn btn-danger btn-sm" style="border-radius: 20px">
+              O'chirish
+            </button>
+          </li>
+        <% }) %>
+      </ul>
+
+      <button id="clean-all" class="btn btn-danger" style="border-radius: 20px">
+        Hammasini o'chirish
+      </button>
     </div>
 
-    <script>
-    document.addEventListener("click", function (e) {
-        if (e.target.classList.contains("delete-me")) {
-            fetch("/delete-item", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ id: e.target.dataset.id })
-            });
-            e.target.parentElement.remove();
-        }
-    });
-</script>
-</body>
-
+ 
+  </body>
 </html>

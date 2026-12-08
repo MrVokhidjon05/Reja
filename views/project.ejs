@@ -11,7 +11,7 @@
 
 <body style="background-color: #701C2C">
     <div class="container">
-        <h1 class="text-center my-5">REJA ISHGA TUSHDI XAVOTIRGA URIN YOQ</h1>
+        <h1 class="text-center my-5 text-white">REJA ISHGA TUSHDI XAVOTIRGA URIN YOQ</h1>
 
         <div class="jumbotron p-3 shadow-sm">
             <form id="create-form" action="/create-item" method="POST">
@@ -19,14 +19,36 @@
                     <input id="create-field" name="item" autofocus autocomplete="off" class="form-control mr-3"
                         type="text" style="flex: 1" />
                     <button class="btn btn-primary" style="border-radius: 20px">
-                        Yangi Harid Qushish
+                        Yangi Reja Qo'shish
                     </button>
                 </div>
             </form>
         </div>
 
-
+        <ul id="item-list" class="list-group pb-5">
+            <% items.forEach(function(item) { %>
+                <li class="list-group-item list-group-item-info d-flex align-items-center justify-content-between">
+                    <span class="item-text"><%= item.reja %></span>
+                    <button data-id="<%= item.id %>" class="delete-me btn btn-danger btn-sm" style="border-radius: 20px">
+                        O'chirish
+                    </button>
+                </li>
+            <% }) %>
+        </ul>
     </div>
+
+    <script>
+    document.addEventListener("click", function (e) {
+        if (e.target.classList.contains("delete-me")) {
+            fetch("/delete-item", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ id: e.target.dataset.id })
+            });
+            e.target.parentElement.remove();
+        }
+    });
+</script>
 </body>
 
 </html>

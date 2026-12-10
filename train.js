@@ -1,17 +1,69 @@
-// TASK B
-function countDigits(text) {
-  let x = 0;
-
-  for (let data of text) {
-    if ("0123456789".includes(data)) {
-      x = x + 1;
-    }
+// TASK C
+class Shop {
+  constructor(non, lagmon, cola) {
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
   }
 
-  return x;
+  vaqt() {
+    const now = new Date();
+    const soat = String(now.getHours());
+    const daqiqa = String(now.getMinutes());
+    return `${soat}:${daqiqa}`;
+  }
+
+  qoldiq() {
+    const natija = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
+    console.log(natija);
+    return natija;
+  }
+
+  sotish(mahsulot, soni) {
+    if (this[mahsulot] === undefined) {
+      console.log(`Bizda ${mahsulot} sotilmaydi!`);
+      return;
+    }
+    if (this[mahsulot] < soni) {
+      console.log(`Kechirasiz, ${mahsulot} yetarli emas! Faqat ${this[mahsulot]}ta bor.`);
+      return;
+    }
+    this[mahsulot] = soni;
+    console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} sotildi.`);
+  }
+
+  qabul(mahsulot, soni) {
+    if (this[mahsulot] === undefined) {
+      console.log(`Bizda ${mahsulot} qabul qilinmaydi!`);
+      return;
+    }
+    this[mahsulot] += soni;
+    console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi.`);
+  }
 }
 
-console.log(countDigits("ad2a54y79wet0sfgb9"));
+const result = new Shop(4, 5, 2);
+result.qoldiq();
+result.sotish("non", 3);
+result.qabul("cola", 4);
+result.qoldiq();
+
+//===========================
+
+// // TASK B
+// function countDigits(text) {
+//   let x = 0;
+//
+//   for (let data of text) {
+//     if ("0123456789".includes(data)) {
+//       x = x + 1;
+//     }
+//   }
+//
+//   return x;
+// }
+//
+// console.log(countDigits("ad2a54y79wet0sfgb9"));
 
 
 // //TASK A

@@ -42,17 +42,11 @@ app.get("/", function (req, res) {
 
 // Yangi reja qo'shish
 app.post("/create-item", (req, res) => {
-  console.log("Formadan keldi:", req.body);
-  const reja = req.body.item || req.body.reja;
-  if (!reja) return res.redirect("/");
-
-  db.collection("plans").insertOne({ reja: reja }, (err, result) => {
-    if (err) {
-      console.error(err);
-      res.end("Xatolik yuz berdi");
-    } else {
-      res.redirect("/");
-    }
+  console.log("user entered /create-item");
+  const new_reja = req.body.reja;
+  db.collection("plans").insertOne({ reja: new_reja }, (err, data) => {
+    console.log(data.ops);
+    res.json(data.ops[0]);
   });
 });
 

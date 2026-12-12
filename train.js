@@ -1,52 +1,66 @@
-// TASK C
-class Shop {
-  constructor(non, lagmon, cola) {
-    this.non = non;
-    this.lagmon = lagmon;
-    this.cola = cola;
-  }
+// TASK D
 
-  vaqt() {
-    const now = new Date();
-    const soat = String(now.getHours());
-    const daqiqa = String(now.getMinutes());
-    return `${soat}:${daqiqa}`;
-  }
+function checkContent(a, b) {
+  if (a.length !== b.length) return false;
 
-  qoldiq() {
-    const natija = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
-    console.log(natija);
-    return natija;
-  }
+  const let1 = a.split("").sort().join("");
+  const let2 = b.split("").sort().join("");
 
-  sotish(mahsulot, soni) {
-    if (this[mahsulot] === undefined) {
-      console.log(`Bizda ${mahsulot} sotilmaydi!`);
-      return;
-    }
-    if (this[mahsulot] < soni) {
-      console.log(`Kechirasiz, ${mahsulot} yetarli emas! Faqat ${this[mahsulot]}ta bor.`);
-      return;
-    }
-    this[mahsulot] = soni;
-    console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} sotildi.`);
-  }
-
-  qabul(mahsulot, soni) {
-    if (this[mahsulot] === undefined) {
-      console.log(`Bizda ${mahsulot} qabul qilinmaydi!`);
-      return;
-    }
-    this[mahsulot] += soni;
-    console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi.`);
-  }
+  return let1 === let2;
 }
 
-const result = new Shop(4, 5, 2);
-result.qoldiq();
-result.sotish("non", 3);
-result.qabul("cola", 4);
-result.qoldiq();
+console.log(checkContent("545545", "445555")); 
+         
+
+// TASK C
+// class Shop {
+//   constructor(non, lagmon, cola) {
+//     this.non = non;
+//     this.lagmon = lagmon;
+//     this.cola = cola;
+//   }
+
+//   vaqt() {
+//     const now = new Date();
+//     const soat = String(now.getHours());
+//     const daqiqa = String(now.getMinutes());
+//     return `${soat}:${daqiqa}`;
+//   }
+
+//   qoldiq() {
+//     const natija = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
+//     console.log(natija);
+//     return natija;
+//   }
+
+//   sotish(mahsulot, soni) {
+//     if (this[mahsulot] === undefined) {
+//       console.log(`Bizda ${mahsulot} sotilmaydi!`);
+//       return;
+//     }
+//     if (this[mahsulot] < soni) {
+//       console.log(`Kechirasiz, ${mahsulot} yetarli emas! Faqat ${this[mahsulot]}ta bor.`);
+//       return;
+//     }
+//     this[mahsulot] = soni;
+//     console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} sotildi.`);
+//   }
+
+//   qabul(mahsulot, soni) {
+//     if (this[mahsulot] === undefined) {
+//       console.log(`Bizda ${mahsulot} qabul qilinmaydi!`);
+//       return;
+//     }
+//     this[mahsulot] += soni;
+//     console.log(`Hozir ${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi.`);
+//   }
+// }
+
+// const result = new Shop(4, 5, 2);
+// result.qoldiq();
+// result.sotish("non", 3);
+// result.qabul("cola", 4);
+// result.qoldiq();
 
 //===========================
 

@@ -75,7 +75,7 @@ app.post("/edit-item", (req, res) => {
 app.post("/delete-all", (req, res) => {
   if (req.body.delete_all) {
     db.collection("plans").deleteMany(function () {
-      res.json({ state: "hamma rejalar ochirildi" });
+      res.json({ state: "Hamma rejalarni o'chirmoqchimisiz?" });
     });
   }
 });

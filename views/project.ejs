@@ -10,8 +10,65 @@
       integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS"
       crossorigin="anonymous"
     />
+    <style>
+      /* Orqa fon ranglari */
+      body {
+        min-height: 100vh;
+        background: linear-gradient(
+          120deg,
+          #8ec5fc,
+          #c9b6ff,
+          #ffb8d2,
+          #ffd9a0,
+          #9be8d0
+        );
+        background-size: 400% 400%;
+        animation: rangli-fon 16s ease-in-out infinite alternate;
+      }
+      @keyframes rangli-fon {
+        from {
+          background-position: 0% 50%;
+        }
+        to {
+          background-position: 100% 50%;
+        }
+      }
+      /* Qurilmasida animatsiyani o'chirib qo'yganlar uchun */
+      @media (prefers-reduced-motion: reduce) {
+        body {
+          animation: none;
+        }
+      }
+      .jumbotron {
+        background-color: #ffffff;
+      }
+      .list-group-item-info {
+        background-color: #f4f8fc;
+        color: #1f3a4d;
+      }
+
+      /* Tugmalar hoveri */
+      .btn {
+        transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+      }
+      .btn:hover {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+      .btn-primary:hover {
+        background-color: #003f88;
+        border-color: #003f88;
+      }
+      .btn-secondary:hover {
+        background-color: #1e7e34;
+        border-color: #1e7e34;
+      }
+      .btn-danger:hover {
+        background-color: #8f1420;
+        border-color: #8f1420;
+      }
+    </style>
   </head>
-  <body style="background-color: #b8bbd1">
+  <body>
     <div class="container">
       <h1 class="display-4 text-center py-1">REJA VA MAQSADLAR</h1>
 

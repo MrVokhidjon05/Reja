@@ -28,7 +28,6 @@ app.set("view engine", "ejs");
 
 // 4. Routes code
 
-// Barcha rejalarni ko'rsatish
 app.get("/", function (req, res) {
   db.collection("plans").find().toArray((err, data) => {
     if (err) {
@@ -40,7 +39,6 @@ app.get("/", function (req, res) {
   });
 });
 
-// Yangi reja qo'shish
 app.post("/create-item", (req, res) => {
   console.log("user entered /create-item");
   const new_reja = req.body.reja;

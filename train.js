@@ -1,15 +1,31 @@
-// TASK D
+// TASK E
 
-function checkContent(a, b) {
-  if (a.length !== b.length) return false;
-
-  const let1 = a.split("").sort().join("");
-  const let2 = b.split("").sort().join("");
-
-  return let1 === let2;
+function findDoublers(text) {
+  for (let a = 0; a < text.length; a++) {
+    for (let b = a + 1; b < text.length; b++) {
+      if (text[a] === text[b]) {
+        return true;
+      }
+    }
+  }
+  return false;
 }
 
-console.log(checkContent("545545", "445555")); 
+console.log(findDoublers("hello"));
+
+
+// TASK D
+
+// function checkContent(a, b) {
+//   if (a.length !== b.length) return false;
+
+//   const let1 = a.split("").sort().join("");
+//   const let2 = b.split("").sort().join("");
+
+//   return let1 === let2;
+// }
+
+// console.log(checkContent("545545", "445555"));
          
 
 // TASK C

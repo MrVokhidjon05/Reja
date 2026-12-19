@@ -1,17 +1,35 @@
-// TASK E
+// TASK K
 
-function findDoublers(text) {
-  for (let a = 0; a < text.length; a++) {
-    for (let b = a + 1; b < text.length; b++) {
-      if (text[a] === text[b]) {
-        return true;
-      }
+function countVowels(text) {
+  const harflar = "aeiou";
+  let count = 0;
+
+  for (const abc of text.toLowerCase()) {
+    if (harflar.includes(abc)) {
+      count++;
     }
   }
-  return false;
+
+  return count;
 }
 
-console.log(findDoublers("hello"));
+console.log(countVowels("alexander"));
+
+
+// TASK E
+
+// function findDoublers(text) {
+//   for (let a = 0; a < text.length; a++) {
+//     for (let b = a + 1; b < text.length; b++) {
+//       if (text[a] === text[b]) {
+//         return true;
+//       }
+//     }
+//   }
+//   return false;
+// }
+
+// console.log(findDoublers("hello"));
 
 
 // TASK D
